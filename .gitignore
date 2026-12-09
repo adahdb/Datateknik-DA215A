@@ -1,0 +1,19 @@
+# Atmel / Microchip Studio build output
+Debug/
+Release/
+*.hex
+*.elf
+*.eep
+*.lss
+*.map
+*.o
+*.obj
+
+# IDE folders and user files
+.vs/
+*.atsuo
+*.user
+
+# macOS archive junk
+__MACOSX/
+.DS_Store
