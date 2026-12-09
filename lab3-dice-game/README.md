@@ -6,7 +6,7 @@ An electronic dice with statistics, written in AVR assembly for the ATmega32U4. 
 
 The program had to be split into include files with one part in each. The keypad code was to return characters by looking them up in a table in program memory, and text was to be stored in program memory and printed with a general print routine. On top of that came the dice game itself, where holding a key rolls the dice and releasing it shows the value. The statistics, the number of throws in total and for each side, were to be kept in SRAM and shown through a statistics module provided by the course.
 
-## What I built
+## What was built
 
 The display shows a welcome text and then asks the player to press 2. While 2 is held, a counter cycles through the values 1 to 6, and the value it stops at when the key is released is the result. Every throw is saved to the statistics. Other keys show the statistics, clear them, or start the course's monitor program.
 

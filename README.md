@@ -1,6 +1,6 @@
 # Datateknik (DA215A)
 
-My labs from this course at Malmö University. It had two parts. The electronics part covered DC circuits and measuring voltage and current, amplifiers and operational amplifiers, diodes and transistors, combinational and sequential digital circuits, capacitors, AD and DA conversion, and how a microprocessor and memory are built. The embedded systems part covered programming the ATmega32U4 microcontroller, first in AVR assembly and then in C, with polling, interrupts, state machines, the ADC and PWM.
+Lab work from this course at Malmö University. The course had two parts. The electronics part covered DC circuits and measuring voltage and current, amplifiers and operational amplifiers, diodes and transistors, combinational and sequential digital circuits, capacitors, AD and DA conversion, and how a microprocessor and memory are built. The embedded systems part covered programming the ATmega32U4 microcontroller, first in AVR assembly and then in C, with polling, interrupts, state machines, the ADC and PWM.
 
 The embedded labs build on each other. The keypad from Lab 1 and the display from Lab 2 are used in every later lab, and the C modules from Lab 4 are reused in Labs 5 and 6.
 

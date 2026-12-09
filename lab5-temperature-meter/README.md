@@ -6,7 +6,7 @@ A temperature meter in C for the ATmega32U4. An LM35 sensor is read with the mic
 
 The program had to reuse the modules from Lab 4 and be written as a state machine, with one state for each way of showing the temperature and keys 1 to 3 to switch between them. The ADC had to be set up to read the sensor with 10x gain and deliver its results through an interrupt instead of the program waiting for them. The circuit was first tested with a potentiometer and then with the sensor.
 
-## What I built
+## What was built
 
 The state machine and the ADC setup. The ADC converts all the time and the interrupt routine keeps the latest value, while the main loop reads the keypad and shows the temperature in the chosen unit. The optional parts, a software filter and a direct Fahrenheit calculation, were not done.
 
